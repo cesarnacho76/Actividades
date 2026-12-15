@@ -1,0 +1,10 @@
+C:\Users\FIEECEC\Documents\click\PracticaMenuStrip\bin\Debug\PracticaMenuStrip.exe.config
+C:\Users\FIEECEC\Documents\click\PracticaMenuStrip\bin\Debug\PracticaMenuStrip.exe
+C:\Users\FIEECEC\Documents\click\PracticaMenuStrip\bin\Debug\PracticaMenuStrip.pdb
+C:\Users\FIEECEC\Documents\click\PracticaMenuStrip\obj\Debug\PracticaMenuStrip.csproj.AssemblyReference.cache
+C:\Users\FIEECEC\Documents\click\PracticaMenuStrip\obj\Debug\PracticaMenuStrip.Form1.resources
+C:\Users\FIEECEC\Documents\click\PracticaMenuStrip\obj\Debug\PracticaMenuStrip.Properties.Resources.resources
+C:\Users\FIEECEC\Documents\click\PracticaMenuStrip\obj\Debug\PracticaMenuStrip.csproj.GenerateResource.cache
+C:\Users\FIEECEC\Documents\click\PracticaMenuStrip\obj\Debug\PracticaMenuStrip.csproj.CoreCompileInputs.cache
+C:\Users\FIEECEC\Documents\click\PracticaMenuStrip\obj\Debug\PracticaMenuStrip.exe
+C:\Users\FIEECEC\Documents\click\PracticaMenuStrip\obj\Debug\PracticaMenuStrip.pdb
